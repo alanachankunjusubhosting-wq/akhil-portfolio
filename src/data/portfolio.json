@@ -1,0 +1,98 @@
+{
+  "profile": {
+    "name": "Akhil Achankunju",
+    "shortName": "Akhil",
+    "role": "Electronics & Communication Engineering Student",
+    "specialization": "Embedded Systems • IoT • Arduino Development • Programming",
+    "location": "Kerala, India",
+    "bio": "Hi, I'm Akhil Achankunju, a second-year Electronics and Communication student from Government Polytechnic College, Ezhukone. I am passionate about IoT, electronics, embedded systems, programming, and technology. I enjoy learning new skills and building practical projects that combine software and hardware technologies. My goal is to continue improving my knowledge and create innovative solutions through electronics and software development.",
+    "tagline": "Building IoT, Embedded Systems & Software Solutions",
+    "heroHeading": "HI, I'M AKHIL",
+    "portrait": "/images/akhil.png"
+  },
+  "contact": {
+    "email": "akhilachankunju33@gmail.com",
+    "phone": "9746172702"
+  },
+  "social": {
+    "github": "",
+    "instagram": "",
+    "linkedin": "",
+    "website": ""
+  },
+  "education": [
+    {
+      "degree": "Diploma in Electronics and Communication Engineering",
+      "institution": "Government Polytechnic College, Ezhukone",
+      "status": "Currently Pursuing",
+      "period": ""
+    },
+    {
+      "degree": "Higher Secondary",
+      "institution": "",
+      "status": "Additional Qualification",
+      "period": "2025–2026"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Electronics",
+      "items": [
+        "Arduino Programming",
+        "Embedded Systems",
+        "Microcontroller Programming",
+        "Circuit Design",
+        "IoT Development",
+        "Electronics Prototyping"
+      ]
+    },
+    {
+      "category": "Programming",
+      "items": [
+        "Python Programming",
+        "C Programming",
+        "Embedded C",
+        "Problem Solving"
+      ]
+    },
+    {
+      "category": "Tools",
+      "items": ["Arduino IDE", "VS Code", "Git", "Proteus"]
+    }
+  ],
+  "marquee": [
+    "ARDUINO",
+    "PYTHON",
+    "EMBEDDED SYSTEMS",
+    "MICROCONTROLLERS",
+    "IOT",
+    "C PROGRAMMING",
+    "ELECTRONICS",
+    "SENSORS",
+    "ARDUINO IDE",
+    "VS CODE"
+  ],
+  "projects": [
+    {
+      "title": "Safe Ride in Bus",
+      "subtitle": "Safety Monitoring System for Public Transportation",
+      "description": "A safety-focused embedded systems and electronics project designed to improve passenger security and monitoring in buses using sensors, microcontrollers, Arduino hardware, and IoT concepts. The project focuses on enhancing transportation safety through real-time monitoring, automated alerts, and intelligent hardware-software integration.",
+      "technologies": [
+        "Arduino",
+        "Embedded Systems",
+        "IoT",
+        "Sensors",
+        "Electronics",
+        "Microcontrollers"
+      ],
+      "role": "Project Developer",
+      "year": "2025",
+      "highlight": true,
+      "gallery": [
+        "/images/project1.png",
+        "/images/project2.png",
+        "/images/project3.png"
+      ]
+    }
+  ]
+}
